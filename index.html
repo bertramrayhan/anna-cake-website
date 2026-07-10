@@ -4,7 +4,43 @@
   <head>
     <meta charset="utf-8" />
     <meta content="width=device-width, initial-scale=1.0" name="viewport" />
-    <title>Anna Cake Jember | Handcrafted Happiness</title>
+    <title>Anna Cake Jember | Kue Rumahan, Pesanan Custom, dan Hampers</title>
+    <meta
+      name="description"
+      content="Anna Cake Jember adalah usaha kue rumahan yang membuat aneka cake, pastry, snack box, dan pesanan custom dengan bahan pilihan dan rasa homemade yang hangat."
+    />
+    <meta
+      name="keywords"
+      content="Anna Cake, kue rumahan Jember, toko kue Jember, cake custom, hampers kue, pastry Jember, snack box, pesanan kue"
+    />
+    <meta name="author" content="Anna Cake Jember" />
+    <meta name="theme-color" content="#FDFBF7" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="icon" type="image/png" href="/src/assets/logo.png" />
+    <link rel="apple-touch-icon" href="/src/assets/logo.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="id_ID" />
+    <meta property="og:site_name" content="Anna Cake Jember" />
+    <meta
+      property="og:title"
+      content="Anna Cake Jember | Kue Rumahan, Pesanan Custom, dan Hampers"
+    />
+    <meta
+      property="og:description"
+      content="Kue rumahan Anna Cake dibuat dengan bahan pilihan, tampilan manis, dan rasa hangat khas homemade."
+    />
+    <meta property="og:image" content="/src/assets/logo.png" />
+    <meta property="og:image:alt" content="Logo Anna Cake Jember" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Anna Cake Jember | Kue Rumahan, Pesanan Custom, dan Hampers"
+    />
+    <meta
+      name="twitter:description"
+      content="Kue rumahan Anna Cake dibuat dengan bahan pilihan, tampilan manis, dan rasa hangat khas homemade."
+    />
+    <meta name="twitter:image" content="/src/assets/logo.png" />
     <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
     <link
       href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400..900;1,400..900&amp;family=Montserrat:wght@100..900&amp;family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;display=swap"
@@ -18,6 +54,24 @@
       href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
       rel="stylesheet"
     />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Bakery",
+        "name": "Anna Cake Jember",
+        "description": "Usaha kue rumahan di Jember yang membuat cake custom, pastry, snack box, dan hampers dengan rasa homemade.",
+        "image": "/src/assets/logo.png",
+        "telephone": "+6282244911102",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Jember",
+          "addressCountry": "ID"
+        },
+        "sameAs": ["https://instagram.com/annacakejember"],
+        "url": "/",
+        "priceRange": "$$"
+      }
+    </script>
     <script id="tailwind-config">
       tailwind.config = {
         darkMode: "class",
@@ -139,7 +193,7 @@
         },
       };
     </script>
-    <link rel="stylesheet" href="src/style.css">
+    <link rel="stylesheet" href="./src/style.css">
   </head>
   <body class="bg-cream-bg text-on-surface font-body-md overflow-x-hidden">
     <!-- TopNavBar -->
@@ -181,11 +235,63 @@
             >Reviews</a
           >
         </div>
-        <a
-          class="bg-dusty-rose text-white px-6 py-2 rounded-full font-label-caps text-label-caps hover:bg-warm-espresso transition-all duration-300 active:scale-95 shadow-sm"
-          href="https://wa.me/6282244911102"
-          >Order Now</a
-        >
+        <div class="flex items-center gap-3">
+          <a
+            class="hidden sm:inline-flex bg-dusty-rose text-white px-6 py-2 rounded-full font-label-caps text-label-caps hover:bg-warm-espresso transition-all duration-300 active:scale-95 shadow-sm"
+            href="https://wa.me/6282244911102"
+            >Order Now</a
+          >
+          <button
+            id="mobile-nav-toggle"
+            class="md:hidden inline-flex items-center justify-center h-11 w-11 rounded-full border border-soft-border bg-white/80 text-warm-espresso shadow-sm transition-colors hover:bg-cream-bg"
+            type="button"
+            aria-controls="mobile-nav-panel"
+            aria-expanded="false"
+            aria-label="Open navigation menu"
+          >
+            <span id="mobile-nav-icon" class="material-symbols-outlined">
+              menu
+            </span>
+          </button>
+        </div>
+      </div>
+      <div
+        id="mobile-nav-panel"
+        class="md:hidden hidden border-b border-soft-border/30 bg-cream-bg/95 backdrop-blur-md"
+      >
+        <div class="px-gutter py-4 max-w-container-max mx-auto flex flex-col gap-4">
+          <a
+            class="text-dusty-rose font-bold border-b border-brass-accent pb-1 font-label-caps text-label-caps"
+            href="#home"
+            >Home</a
+          >
+          <a
+            class="text-warm-espresso/70 hover:text-dusty-rose transition-all duration-300 font-label-caps text-label-caps"
+            href="#about"
+            >About</a
+          >
+          <a
+            class="text-warm-espresso/70 hover:text-dusty-rose transition-all duration-300 font-label-caps text-label-caps"
+            href="#menu"
+            >Menu</a
+          >
+          <a
+            class="text-warm-espresso/70 hover:text-dusty-rose transition-all duration-300 font-label-caps text-label-caps"
+            href="#gallery"
+            >Gallery</a
+          >
+          <a
+            class="text-warm-espresso/70 hover:text-dusty-rose transition-all duration-300 font-label-caps text-label-caps"
+            href="#reviews"
+            >Reviews</a
+          >
+          <a
+            class="inline-flex items-center justify-center bg-dusty-rose text-white px-6 py-3 rounded-full font-label-caps text-label-caps hover:bg-warm-espresso transition-all duration-300 active:scale-95 shadow-sm"
+            href="https://wa.me/6282244911102"
+          >
+            Order Now
+          </a>
+        </div>
       </div>
     </nav>
     <!-- Hero Section -->
@@ -254,6 +360,7 @@
             Cerita dari Dapur Kami
           </h2>
           <p
+            id="about-text"
             class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed"
           >
             Berawal dari kegemaran menyajikan kebahagiaan manis untuk keluarga,
@@ -277,169 +384,10 @@
           </h2>
         </div>
         <div
-          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-x-8 gap-y-12"
+          id="menu-grid"
+          class="flex flex-wrap justify-center gap-x-8 gap-y-12"
         >
-          <!-- Eclairs -->
-          <div class="group">
-            <div
-              class="aspect-square overflow-hidden mb-6 rounded-lg border border-soft-border bg-white p-2"
-            >
-              <img
-                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
-                data-alt="Exquisite French eclairs with a glossy chocolate glaze and tiny gold leaf accents, arranged neatly on a ceramic platter. Elegant, soft-focus studio lighting highlights the smooth texture and premium filling, evoking a sense of boutique luxury."
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAF_PlZy9L0hFuUILCgdQ_cgi1LR8E1bR8zw110wvn4IxAYejInSSD6MGcEkdmWasqM51SSZXZFaIP4wQmeR7aDdhxXCMpkavLvwG0VmVYrjkKg2TzyqVVl59_tLb-I5jRmdOYb9SL-hHNT90ZjjD8rZN-TcbA6K_JZdLdQCrGWtC9ZXteWgqDWUYg6WByPfbWb-LRLIFzivlbU0v3alWFgTb4nDr9StfM7Olwipo3YclDyM1QBMGC3qg"
-              />
-            </div>
-            <div class="text-center">
-              <h3 class="font-headline-md text-2xl text-warm-espresso mb-1">
-                Eclairs
-              </h3>
-              <p class="text-on-surface-variant text-sm mb-2">
-                Lembut dengan isian fla premium.
-              </p>
-              <span class="font-label-caps text-brass-accent"
-                >Mulai dari Rp 15.000</span
-              >
-            </div>
-          </div>
-          <!-- Risoles Mayo -->
-          <div class="group">
-            <div
-              class="aspect-square overflow-hidden mb-6 rounded-lg border border-soft-border bg-white p-2"
-            >
-              <img
-                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
-                data-alt="Crispy, golden-brown Risoles Mayo stacked elegantly, with one cut open to reveal a rich, creamy mayonnaise and ham filling. High-resolution food photography with warm, appetizing tones on a light marble surface."
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7pKC2u-MQFyZhquI4x-YvRfWbSB_x-G2brdDz1Tg42B3hNm5kCSayOlPGP9wy3__SqgSMtgpQRuimUlOwkpvwvKReU7_RkGJyIh0CK-nRxjQzcB2qt-tTqkjyqzxPYa2TsjrrqG9afouXOBeVuhnBlCnsOHOIe9gJWGyyb_K9lvAOKrjyCytkipE78F-Nppm_Act5i2Y73ONeMmtY5ZMCP20FvnZfqZDuNE-Sd4_g0fW-xSWmW3Wezg"
-              />
-            </div>
-            <div class="text-center">
-              <h3 class="font-headline-md text-2xl text-warm-espresso mb-1">
-                Risoles Mayo
-              </h3>
-              <p class="text-on-surface-variant text-sm mb-2">
-                Isian melimpah, gurih di setiap gigitan.
-              </p>
-              <span class="font-label-caps text-brass-accent"
-                >Mulai dari Rp 8.000</span
-              >
-            </div>
-          </div>
-          <!-- Donat Kentang -->
-          <div class="group">
-            <div
-              class="aspect-square overflow-hidden mb-6 rounded-lg border border-soft-border bg-white p-2"
-            >
-              <img
-                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
-                data-alt="A cluster of classic potato donuts (donat kentang) generously dusted with fine powdered sugar, presented on a rustic linen napkin. The donuts look incredibly soft and fluffy with a light golden crust, captured in airy, morning light."
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqHs3CAOoctCd432_mPhSibWd4A3YzTWL2XHfjDKPKnguWibagUAHiJlmpLUQD6cPq57fhLDt964-0uu873Gs7TBBKB7Fi7g6dJBqDAWKIPDPyy5ETVXq9jsJLCofJYGlM3W5UnSihOqrP09NelOuK9FTiEnB-VosuBFeFodrjkmlI5Ya5bBWG5zJhQ1p41D89DK888o3gMGLZo_oaioj7g0m9qn3V2H4sFajkRzy1LRfMDb07u85AOQ"
-              />
-            </div>
-            <div class="text-center">
-              <h3 class="font-headline-md text-2xl text-warm-espresso mb-1">
-                Donat Kentang
-              </h3>
-              <p class="text-on-surface-variant text-sm mb-2">
-                Empuk, lembut, dengan taburan gula halus klasik.
-              </p>
-              <span class="font-label-caps text-brass-accent"
-                >Mulai dari Rp 6.000</span
-              >
-            </div>
-          </div>
-          <!-- Zuppa Soup -->
-          <div class="group">
-            <div
-              class="aspect-square overflow-hidden mb-6 rounded-lg border border-soft-border bg-white p-2"
-            >
-              <img
-                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
-                data-alt="A piping hot bowl of creamy Zuppa Soup with a perfectly puffed, golden-brown pastry dome. Steam rising from the edges, set against a cozy, high-end cafe backdrop. The visual is warm, inviting, and signals premium quality."
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtnecxyaoDxL5jNw14IrMwmHNMy-ZXod0dmOsgjv7nS6BpYuo2dseq4EfYqB8Km6in9pgZ5jSj-fdrTWZIxWBZ5KmAFAeIS57eAjcU9XtDMu3YEX8u3E_dYJPSGCn5elJhecdWXUWme1eGwzB6VLrRb3nhQq47IC6USMildhlY6fDbcI-FTgoJ-CqMOdD9uhC7BtFZ8bEzQqPHaRLlBJblTvwIrnylReqp5ZK8IXStQ-uqZrH6zxocCg"
-              />
-            </div>
-            <div class="text-center">
-              <h3 class="font-headline-md text-2xl text-warm-espresso mb-1">
-                Zuppa Soup
-              </h3>
-              <p class="text-on-surface-variant text-sm mb-2">
-                Hangat, creamy, dengan pastry renyah.
-              </p>
-              <span class="font-label-caps text-brass-accent"
-                >Mulai dari Rp 25.000</span
-              >
-            </div>
-          </div>
-          <!-- Lasagna -->
-          <div class="group">
-            <div
-              class="aspect-square overflow-hidden mb-6 rounded-lg border border-soft-border bg-white p-2"
-            >
-              <img
-                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
-                data-alt="A slice of hearty, multi-layered beef lasagna with bubbling melted cheese and rich tomato meat sauce. Plated on a high-end white ceramic dish with a sprig of fresh basil. Editorial style lighting emphasizing the savory layers."
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDrTN5SpZ03zcW3JvqPkrEuE060MTi62v6HAVGLVinqViqN3Cphwqg4YNcbgegerNq7blzFnVfmxY-Gz5JbC_w4bHpQwBLXWGE-Xmn8ruskLTifhxQOs69Pep6OtQjvpCDMe0WiS3HXDSq3pHnVqup5kzyUZaguAVeCxBQudzerlC3EFlKka9NrXyt9VRHVtFTg6_h1nDtB8GjRdX_Dd4gYmMa0w7LMv2MZEKnWM-Jewr3qZpBeFpQ5-Q"
-              />
-            </div>
-            <div class="text-center">
-              <h3 class="font-headline-md text-2xl text-warm-espresso mb-1">
-                Lasagna
-              </h3>
-              <p class="text-on-surface-variant text-sm mb-2">
-                Lapisan pasta dengan saus daging melimpah.
-              </p>
-              <span class="font-label-caps text-brass-accent"
-                >Mulai dari Rp 35.000</span
-              >
-            </div>
-          </div>
-          <!-- Klappertart -->
-          <div class="group">
-            <div
-              class="aspect-square overflow-hidden mb-6 rounded-lg border border-soft-border bg-white p-2"
-            >
-              <img
-                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
-                data-alt="Traditional Klappertart in a small foil tray, topped with cinnamon powder, raisins, and slivered almonds. The texture looks moist and creamy, photographed in soft-focus natural light on a warm wood background."
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCIA12Lji0J2hbYwv8eC5_amUiQ9c7Wg4gaT9wHagDwsrV6KAbhil70ixMBKE3m1bAM8fMJpfpgGmHk46l3vo2bO_WRV3TTvPXjA4r_jEZvB5fKILYsUH26-7968JNPQsGihO-Kc1mmnoPuRi6WG3ZJO_9poZteQlcebYFq74dN4isDMjEslr_MiPbuvVF_FfmfvRDRjMMsVVjoRf74e5_dlR5FeNXDvXD_3vdK19igVNDgzbDFWJuBA"
-              />
-            </div>
-            <div class="text-center">
-              <h3 class="font-headline-md text-2xl text-warm-espresso mb-1">
-                Klappertart
-              </h3>
-              <p class="text-on-surface-variant text-sm mb-2">
-                Tekstur lembut dengan kelapa muda pilihan.
-              </p>
-              <span class="font-label-caps text-brass-accent"
-                >Mulai dari Rp 20.000</span
-              >
-            </div>
-          </div>
-          <!-- Schotel -->
-          <div class="group">
-            <div
-              class="aspect-square overflow-hidden mb-6 rounded-lg border border-soft-border bg-white p-2"
-            >
-              <img
-                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
-                data-alt="Baked Macaroni Schotel in a porcelain baking dish, with a thick, golden cheese crust and visible bits of smoked beef. The shot is overhead, showing the rustic texture and savory appeal of the dish."
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfXigHleQ4SOJYd0P8Y8y4mxZ89uFI040qEdzcPEBmFSRePl4PT2TAdurhI1TpUPKzfW9AX8kmnaq4GXbQIYcynhygsd0qABCE6TW3pMxdfVNOgX3Aj4aurs1UqULb21iuYm76AY1c2zDtL5sDXHRwXEqQid9ikzvJpMDj4IHxMzK3dZR7jptbm7PtX5BzyuH0VgUKvfskDHqIiVLiOVCgppwKOs-VKHMyrs27aeKmSFTR61yEKRhnqA"
-              />
-            </div>
-            <div class="text-center">
-              <h3 class="font-headline-md text-2xl text-warm-espresso mb-1">
-                Schotel
-              </h3>
-              <p class="text-on-surface-variant text-sm mb-2">
-                Makaroni panggang klasik yang gurih dan padat.
-              </p>
-              <span class="font-label-caps text-brass-accent"
-                >Mulai dari Rp 25.000</span
-              >
-            </div>
-          </div>
+          
         </div>
         <div class="mt-20 w-full foliage-divider"></div>
       </div>
@@ -523,7 +471,7 @@
             Apa Kata Mereka?
           </h2>
         </div>
-        <div class="grid md:grid-cols-3 gap-8">
+        <div id="testimonials-grid" class="flex flex-wrap justify-center gap-8">
           <div
             class="bg-white p-10 border border-soft-border rounded-lg text-center shadow-sm"
           >
@@ -593,14 +541,6 @@
             <span class="material-symbols-outlined">camera</span>
             INSTAGRAM
           </a>
-        </div>
-        <div class="pt-8 space-y-2">
-          <p class="font-label-caps text-brass-accent text-sm">
-            JAM OPERASIONAL
-          </p>
-          <p class="font-headline-md text-xl text-warm-espresso">
-            08.00 - 18.00 WIB
-          </p>
         </div>
       </div>
     </section>
