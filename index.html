@@ -139,25 +139,7 @@
         },
       };
     </script>
-    <style>
-      .material-symbols-outlined {
-        font-variation-settings:
-          "FILL" 0,
-          "wght" 300,
-          "GRAD" 0,
-          "opsz" 24;
-      }
-      .foliage-divider {
-        height: 40px;
-        background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 20" preserveAspectRatio="none"><path d="M0,10 Q25,0 50,10 T100,10" fill="none" stroke="%23D4AF37" stroke-width="0.5"/><path d="M10,10 C15,5 20,5 25,10" fill="none" stroke="%23D4AF37" stroke-width="0.3"/><path d="M75,10 C80,15 85,15 90,10" fill="none" stroke="%23D4AF37" stroke-width="0.3"/></svg>');
-        background-repeat: no-repeat;
-        background-position: center;
-        background-size: 300px;
-      }
-      .text-shadow-sm {
-        text-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
-      }
-    </style>
+    <link rel="stylesheet" href="src/style.css">
   </head>
   <body class="bg-cream-bg text-on-surface font-body-md overflow-x-hidden">
     <!-- TopNavBar -->
@@ -201,7 +183,7 @@
         </div>
         <a
           class="bg-dusty-rose text-white px-6 py-2 rounded-full font-label-caps text-label-caps hover:bg-warm-espresso transition-all duration-300 active:scale-95 shadow-sm"
-          href="https://wa.me/yournumber"
+          href="https://wa.me/6282244911102"
           >Order Now</a
         >
       </div>
@@ -240,7 +222,7 @@
       </div>
       <a
         class="inline-flex items-center gap-3 bg-dusty-rose text-white px-10 py-5 rounded-full font-label-caps text-body-lg hover:bg-warm-espresso transition-all duration-500 shadow-xl hover:-translate-y-1"
-        href="https://wa.me/628123456789"
+        href="https://wa.me/6282244911102"
       >
         <span class="material-symbols-outlined">chat</span>
         PESAN VIA WHATSAPP
@@ -579,7 +561,7 @@
       </div>
     </section>
     <!-- Hubungi Kami -->
-    <section class="py-section-gap-desktop px-gutter bg-white relative">
+    <section class="py-section-gap-desktop px-gutter bg-white relative" id="contact">
       <div
         class="absolute inset-0 opacity-5 pointer-events-none"
         style="
@@ -599,13 +581,13 @@
         >
           <a
             class="w-full md:w-auto flex items-center justify-center gap-3 bg-dusty-rose text-white px-10 py-4 rounded-full font-label-caps text-label-caps hover:bg-warm-espresso transition-all duration-300"
-            href="https://wa.me/628123456789"
+            href="https://wa.me/6282244911102"
           >
             <span class="material-symbols-outlined">chat</span>
             WHATSAPP
           </a>
           <a
-            class="w-full md:w-auto flex items-center justify-center gap-3 border border-brass-accent text-warm-espresso px-10 py-4 rounded-full font-label-caps text-label-caps hover:bg-cream-bg transition-all duration-300"
+            class="w-full md:w-auto flex items-center justify-center gap-3 border border-brass-accent text-warm-espresso px-10 py-4 rounded-full font-label-caps text-label-caps transition-all duration-300 hover:bg-cream-bg hover:text-dusty-rose hover:border-dusty-rose hover:-translate-y-0.5 hover:shadow-sm"
             href="https://instagram.com/annacakejember"
           >
             <span class="material-symbols-outlined">camera</span>
@@ -624,9 +606,9 @@
     </section>
     <!-- Footer -->
     <footer
-      class="bg-cream-bg border-t border-soft-border py-section-gap-desktop px-gutter"
+      class="bg-cream-bg border-t border-soft-border py-16 md:py-20 px-gutter"
     >
-      <div class="flex flex-col items-center gap-8 max-w-container-max mx-auto">
+      <div class="flex flex-col items-center gap-6 max-w-container-max mx-auto">
         <div class="font-headline-md text-headline-md text-warm-espresso">
           Anna Cake
         </div>
@@ -648,36 +630,26 @@
           >
         </nav>
         <div class="w-32 foliage-divider opacity-30"></div>
-        <p
-          class="text-warm-espresso/50 font-label-caps text-label-caps text-center"
-        >
-          © 2026 Anna Cake Jember. Handcrafted with love.
-        </p>
+        <div class="space-y-2 text-center">
+          <p
+            class="text-warm-espresso/50 font-label-caps text-label-caps text-center"
+          >
+            © 2026 Anna Cake Jember. Handcrafted with love.
+          </p>
+          <p class="text-warm-espresso/60 font-label-caps text-label-caps">
+            Website by
+            <a
+              class="text-dusty-rose hover:text-warm-espresso transition-colors underline decoration-brass-accent underline-offset-4"
+              href="https://bertramrayhan.vercel.app/"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Bertram Rayhan
+            </a>
+          </p>
+        </div>
       </div>
     </footer>
-    <script>
-      // Simple observer for fade-in animations
-      const observer = new IntersectionObserver(
-        (entries) => {
-          entries.forEach((entry) => {
-            if (entry.isIntersecting) {
-              entry.target.classList.add("opacity-100", "translate-y-0");
-              entry.target.classList.remove("opacity-0", "translate-y-10");
-            }
-          });
-        },
-        { threshold: 0.1 },
-      );
-
-      document.querySelectorAll("section, .group").forEach((el) => {
-        el.classList.add(
-          "transition-all",
-          "duration-1000",
-          "opacity-0",
-          "translate-y-10",
-        );
-        observer.observe(el);
-      });
-    </script>
+    <script type="module" src="/src/main.js"></script>
   </body>
 </html>
