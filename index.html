@@ -1,13 +1,683 @@
 <!doctype html>
-<html lang="en">
+
+<html class="scroll-smooth" lang="id">
   <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>anna-cake-website</title>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Anna Cake Jember | Handcrafted Happiness</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400..900;1,400..900&amp;family=Montserrat:wght@100..900&amp;family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "error-container": "#ffdad6",
+              error: "#ba1a1a",
+              "inverse-primary": "#c8c6c3",
+              "inverse-surface": "#3f2d1e",
+              "warm-espresso": "#4A3728",
+              "cream-bg": "#FDFBF7",
+              background: "#fff8f5",
+              "soft-border": "#E8E2D9",
+              "on-tertiary": "#ffffff",
+              "secondary-fixed": "#ffe088",
+              "on-secondary": "#ffffff",
+              "brass-accent": "#D4AF37",
+              "tertiary-container": "#fffaf9",
+              "on-error": "#ffffff",
+              "tertiary-fixed-dim": "#ecbda4",
+              "surface-container-low": "#fff1e9",
+              "on-background": "#28180b",
+              "surface-bright": "#fff8f5",
+              "surface-variant": "#fbddc7",
+              "outline-variant": "#c6c7c0",
+              "surface-dim": "#f2d4bf",
+              "surface-container-high": "#ffe3cf",
+              "on-tertiary-fixed-variant": "#603f2d",
+              "secondary-container": "#fed65b",
+              "on-secondary-fixed-variant": "#574500",
+              "primary-fixed-dim": "#c8c6c3",
+              surface: "#fff8f5",
+              tertiary: "#7a5642",
+              "surface-container": "#ffeadc",
+              "dusty-rose": "#DCAE96",
+              "primary-fixed": "#e4e2de",
+              outline: "#767872",
+              "tertiary-fixed": "#ffdbca",
+              secondary: "#735c00",
+              "surface-tint": "#5e5e5c",
+              "on-error-container": "#93000a",
+              "on-tertiary-container": "#926b56",
+              "inverse-on-surface": "#ffede2",
+              "on-primary": "#ffffff",
+              "on-primary-fixed": "#1b1c1a",
+              "primary-container": "#fdfbf7",
+              primary: "#5e5e5c",
+              "on-secondary-fixed": "#241a00",
+              "on-surface": "#28180b",
+              "on-secondary-container": "#745c00",
+              "surface-container-lowest": "#ffffff",
+              "secondary-fixed-dim": "#e9c349",
+              "on-tertiary-fixed": "#2e1506",
+              "on-primary-fixed-variant": "#474744",
+              "on-surface-variant": "#454742",
+            },
+            borderRadius: {
+              DEFAULT: "0.125rem",
+              lg: "0.25rem",
+              xl: "0.5rem",
+              full: "0.75rem",
+            },
+            spacing: {
+              "section-gap-mobile": "64px",
+              gutter: "24px",
+              "section-gap-desktop": "120px",
+              "container-max": "1140px",
+              base: "8px",
+            },
+            fontFamily: {
+              "body-md": ["Montserrat"],
+              "headline-lg": ["Bodoni Moda"],
+              "headline-lg-mobile": ["Bodoni Moda"],
+              "display-lg": ["Bodoni Moda"],
+              "body-lg": ["Montserrat"],
+              "headline-md": ["Bodoni Moda"],
+              "subheading-accent": ["Playfair Display"],
+              "label-caps": ["Montserrat"],
+            },
+            fontSize: {
+              "body-md": ["16px", { lineHeight: "1.6", fontWeight: "400" }],
+              "headline-lg": ["48px", { lineHeight: "1.2", fontWeight: "500" }],
+              "headline-lg-mobile": [
+                "32px",
+                { lineHeight: "1.2", fontWeight: "500" },
+              ],
+              "display-lg": [
+                "64px",
+                {
+                  lineHeight: "1.1",
+                  letterSpacing: "-0.02em",
+                  fontWeight: "600",
+                },
+              ],
+              "body-lg": [
+                "18px",
+                {
+                  lineHeight: "1.6",
+                  letterSpacing: "0.01em",
+                  fontWeight: "300",
+                },
+              ],
+              "headline-md": ["32px", { lineHeight: "1.3", fontWeight: "400" }],
+              "subheading-accent": [
+                "20px",
+                { lineHeight: "1.4", fontWeight: "400" },
+              ],
+              "label-caps": [
+                "12px",
+                {
+                  lineHeight: "1.0",
+                  letterSpacing: "0.15em",
+                  fontWeight: "600",
+                },
+              ],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings:
+          "FILL" 0,
+          "wght" 300,
+          "GRAD" 0,
+          "opsz" 24;
+      }
+      .foliage-divider {
+        height: 40px;
+        background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 20" preserveAspectRatio="none"><path d="M0,10 Q25,0 50,10 T100,10" fill="none" stroke="%23D4AF37" stroke-width="0.5"/><path d="M10,10 C15,5 20,5 25,10" fill="none" stroke="%23D4AF37" stroke-width="0.3"/><path d="M75,10 C80,15 85,15 90,10" fill="none" stroke="%23D4AF37" stroke-width="0.3"/></svg>');
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: 300px;
+      }
+      .text-shadow-sm {
+        text-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+      }
+    </style>
   </head>
-  <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.js"></script>
+  <body class="bg-cream-bg text-on-surface font-body-md overflow-x-hidden">
+    <!-- TopNavBar -->
+    <nav
+      class="fixed top-0 w-full bg-cream-bg/80 backdrop-blur-md z-50 border-b border-soft-border/30"
+    >
+      <div
+        class="flex justify-between items-center px-gutter py-4 max-w-container-max mx-auto"
+      >
+        <div
+          class="font-headline-md text-headline-md text-warm-espresso tracking-tight"
+        >
+          Anna Cake
+        </div>
+        <div class="hidden md:flex gap-8 items-center">
+          <a
+            class="text-dusty-rose font-bold border-b-2 border-brass-accent pb-1 font-label-caps text-label-caps"
+            href="#home"
+            >Home</a
+          >
+          <a
+            class="text-warm-espresso/70 hover:text-dusty-rose transition-all duration-300 font-label-caps text-label-caps"
+            href="#about"
+            >About</a
+          >
+          <a
+            class="text-warm-espresso/70 hover:text-dusty-rose transition-all duration-300 font-label-caps text-label-caps"
+            href="#menu"
+            >Menu</a
+          >
+          <a
+            class="text-warm-espresso/70 hover:text-dusty-rose transition-all duration-300 font-label-caps text-label-caps"
+            href="#gallery"
+            >Gallery</a
+          >
+          <a
+            class="text-warm-espresso/70 hover:text-dusty-rose transition-all duration-300 font-label-caps text-label-caps"
+            href="#reviews"
+            >Reviews</a
+          >
+        </div>
+        <a
+          class="bg-dusty-rose text-white px-6 py-2 rounded-full font-label-caps text-label-caps hover:bg-warm-espresso transition-all duration-300 active:scale-95 shadow-sm"
+          href="https://wa.me/yournumber"
+          >Order Now</a
+        >
+      </div>
+    </nav>
+    <!-- Hero Section -->
+    <header
+      class="pt-32 pb-section-gap-desktop px-gutter flex flex-col items-center text-center"
+      id="home"
+    >
+<div class="mb-8 animate-fade-in">
+  <img
+    alt="Anna Cake Logo"
+    class="h-48 w-48 md:h-64 md:w-64 object-cover rounded-full mx-auto"
+    src="src/assets/logo.png"
+  />
+</div>
+      <h1
+        class="font-display-lg text-display-lg text-warm-espresso mb-4 md:text-[80px] leading-tight"
+      >
+        Anna Cake
+      </h1>
+      <p
+        class="font-subheading-accent text-subheading-accent text-tertiary italic max-w-2xl mx-auto mb-12"
+      >
+        "Kue rumahan lezat, dibuat dengan cinta di Jember"
+      </p>
+      <div
+        class="relative w-full max-w-5xl aspect-[16/9] mb-16 overflow-hidden rounded-xl"
+      >
+        <div class="absolute inset-0 bg-warm-espresso/10 z-10"></div>
+        <img
+          class="w-full h-full object-cover transform hover:scale-105 transition-transform duration-1000"
+          data-alt="A premium, close-up photograph of a decadent layered chocolate cake with glossy ganache and fresh berries, captured in warm, golden afternoon light on a rustic wooden table within a boutique bakery setting. The image uses a soft-focus background to emphasize the artisanal textures of the cake. The aesthetic is elegant and appetizing, perfectly matching the cream and dusty rose color story."
+          src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfdBtrHSW0adCWgmHMEnt02RrG_-pyxOI6s_zG5LeSK4zNWMcq2Xk8BtoyfBRKt35R5orLxPBRXAQkWeM-F8jEF6yZYR8A4WZUFL4laMIFzwTlpAvQWZU66jaNyptRhnMh55qU1g8nVEq1MyzN9VAtq_YE_oEekMjUvpeIeWZ757ajxu_AwW2Gb3kYICjcs3Gfqhf12BoL61yuCeetEoJZeN-g9_hYN02oaFIvl0qVDzwY9Drtehux9w"
+        />
+      </div>
+      <a
+        class="inline-flex items-center gap-3 bg-dusty-rose text-white px-10 py-5 rounded-full font-label-caps text-body-lg hover:bg-warm-espresso transition-all duration-500 shadow-xl hover:-translate-y-1"
+        href="https://wa.me/628123456789"
+      >
+        <span class="material-symbols-outlined">chat</span>
+        PESAN VIA WHATSAPP
+      </a>
+      <div class="mt-24 w-full max-w-xs mx-auto foliage-divider"></div>
+    </header>
+    <!-- Tentang Kami -->
+    <section class="py-section-gap-desktop px-gutter bg-white" id="about">
+      <div
+        class="max-w-container-max mx-auto grid md:grid-cols-2 gap-16 items-center"
+      >
+        <div class="order-2 md:order-1">
+          <div
+            class="relative aspect-[4/5] rounded-lg overflow-hidden border border-soft-border"
+          >
+            <img
+              class="w-full h-full object-cover"
+              data-alt="A warm and personal shot of a baker's hands dusted with flour, delicately kneading dough on a sunlit marble countertop. Soft, ethereal lighting spills across the workspace, creating long shadows and a serene, handcrafted atmosphere. The scene is intimate and authentic, highlighting the premium home-made quality and artisanal dedication of the bakery."
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuD86-aPf4UBa3uAEromejnulH360u0qiVh8-M67Ci9XtSNOFgvviH9m8Y-oJ5SlMRUdaOlo1VlnhcIS85erUBth1YIHGiLk6biLIBHtKWkY_Tl1nQVul4mfN1ec5R5YGJ7PGYShcaiYPlxzSDOtnPsqyMxxStj4O1RevHUYy2h3RQgeavJ-ee0C-YsTRng4-opNphk1jNsJA7AYqFliqqG0uUIlVYsbM40qekH4J19sQowLIUZSOj4v4g"
+            />
+          </div>
+        </div>
+        <div class="order-1 md:order-2 space-y-8">
+          <span
+            class="font-label-caps text-label-caps text-brass-accent tracking-[0.3em]"
+            >WARISAN RASA</span
+          >
+          <h2 class="font-headline-lg text-headline-lg text-warm-espresso">
+            Cerita dari Dapur Kami
+          </h2>
+          <p
+            class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed"
+          >
+            Berawal dari kegemaran menyajikan kebahagiaan manis untuk keluarga,
+            Anna Cake menghadirkan kue rumahan yang fresh setiap hari.
+            Menggunakan bahan pilihan berkualitas dan dibuat dengan penuh
+            ketulusan di setiap suapannya.
+          </p>
+        </div>
+      </div>
+    </section>
+    <!-- Menu Section -->
+    <section class="py-section-gap-desktop px-gutter bg-cream-bg" id="menu">
+      <div class="max-w-container-max mx-auto">
+        <div class="text-center mb-20">
+          <span
+            class="font-label-caps text-label-caps text-brass-accent tracking-[0.3em]"
+            >THE COLLECTION</span
+          >
+          <h2 class="font-headline-lg text-headline-lg text-warm-espresso mt-2">
+            Menu Spesial Kami
+          </h2>
+        </div>
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-x-8 gap-y-12"
+        >
+          <!-- Eclairs -->
+          <div class="group">
+            <div
+              class="aspect-square overflow-hidden mb-6 rounded-lg border border-soft-border bg-white p-2"
+            >
+              <img
+                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                data-alt="Exquisite French eclairs with a glossy chocolate glaze and tiny gold leaf accents, arranged neatly on a ceramic platter. Elegant, soft-focus studio lighting highlights the smooth texture and premium filling, evoking a sense of boutique luxury."
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAF_PlZy9L0hFuUILCgdQ_cgi1LR8E1bR8zw110wvn4IxAYejInSSD6MGcEkdmWasqM51SSZXZFaIP4wQmeR7aDdhxXCMpkavLvwG0VmVYrjkKg2TzyqVVl59_tLb-I5jRmdOYb9SL-hHNT90ZjjD8rZN-TcbA6K_JZdLdQCrGWtC9ZXteWgqDWUYg6WByPfbWb-LRLIFzivlbU0v3alWFgTb4nDr9StfM7Olwipo3YclDyM1QBMGC3qg"
+              />
+            </div>
+            <div class="text-center">
+              <h3 class="font-headline-md text-2xl text-warm-espresso mb-1">
+                Eclairs
+              </h3>
+              <p class="text-on-surface-variant text-sm mb-2">
+                Lembut dengan isian fla premium.
+              </p>
+              <span class="font-label-caps text-brass-accent"
+                >Mulai dari Rp 15.000</span
+              >
+            </div>
+          </div>
+          <!-- Risoles Mayo -->
+          <div class="group">
+            <div
+              class="aspect-square overflow-hidden mb-6 rounded-lg border border-soft-border bg-white p-2"
+            >
+              <img
+                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                data-alt="Crispy, golden-brown Risoles Mayo stacked elegantly, with one cut open to reveal a rich, creamy mayonnaise and ham filling. High-resolution food photography with warm, appetizing tones on a light marble surface."
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7pKC2u-MQFyZhquI4x-YvRfWbSB_x-G2brdDz1Tg42B3hNm5kCSayOlPGP9wy3__SqgSMtgpQRuimUlOwkpvwvKReU7_RkGJyIh0CK-nRxjQzcB2qt-tTqkjyqzxPYa2TsjrrqG9afouXOBeVuhnBlCnsOHOIe9gJWGyyb_K9lvAOKrjyCytkipE78F-Nppm_Act5i2Y73ONeMmtY5ZMCP20FvnZfqZDuNE-Sd4_g0fW-xSWmW3Wezg"
+              />
+            </div>
+            <div class="text-center">
+              <h3 class="font-headline-md text-2xl text-warm-espresso mb-1">
+                Risoles Mayo
+              </h3>
+              <p class="text-on-surface-variant text-sm mb-2">
+                Isian melimpah, gurih di setiap gigitan.
+              </p>
+              <span class="font-label-caps text-brass-accent"
+                >Mulai dari Rp 8.000</span
+              >
+            </div>
+          </div>
+          <!-- Donat Kentang -->
+          <div class="group">
+            <div
+              class="aspect-square overflow-hidden mb-6 rounded-lg border border-soft-border bg-white p-2"
+            >
+              <img
+                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                data-alt="A cluster of classic potato donuts (donat kentang) generously dusted with fine powdered sugar, presented on a rustic linen napkin. The donuts look incredibly soft and fluffy with a light golden crust, captured in airy, morning light."
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqHs3CAOoctCd432_mPhSibWd4A3YzTWL2XHfjDKPKnguWibagUAHiJlmpLUQD6cPq57fhLDt964-0uu873Gs7TBBKB7Fi7g6dJBqDAWKIPDPyy5ETVXq9jsJLCofJYGlM3W5UnSihOqrP09NelOuK9FTiEnB-VosuBFeFodrjkmlI5Ya5bBWG5zJhQ1p41D89DK888o3gMGLZo_oaioj7g0m9qn3V2H4sFajkRzy1LRfMDb07u85AOQ"
+              />
+            </div>
+            <div class="text-center">
+              <h3 class="font-headline-md text-2xl text-warm-espresso mb-1">
+                Donat Kentang
+              </h3>
+              <p class="text-on-surface-variant text-sm mb-2">
+                Empuk, lembut, dengan taburan gula halus klasik.
+              </p>
+              <span class="font-label-caps text-brass-accent"
+                >Mulai dari Rp 6.000</span
+              >
+            </div>
+          </div>
+          <!-- Zuppa Soup -->
+          <div class="group">
+            <div
+              class="aspect-square overflow-hidden mb-6 rounded-lg border border-soft-border bg-white p-2"
+            >
+              <img
+                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                data-alt="A piping hot bowl of creamy Zuppa Soup with a perfectly puffed, golden-brown pastry dome. Steam rising from the edges, set against a cozy, high-end cafe backdrop. The visual is warm, inviting, and signals premium quality."
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtnecxyaoDxL5jNw14IrMwmHNMy-ZXod0dmOsgjv7nS6BpYuo2dseq4EfYqB8Km6in9pgZ5jSj-fdrTWZIxWBZ5KmAFAeIS57eAjcU9XtDMu3YEX8u3E_dYJPSGCn5elJhecdWXUWme1eGwzB6VLrRb3nhQq47IC6USMildhlY6fDbcI-FTgoJ-CqMOdD9uhC7BtFZ8bEzQqPHaRLlBJblTvwIrnylReqp5ZK8IXStQ-uqZrH6zxocCg"
+              />
+            </div>
+            <div class="text-center">
+              <h3 class="font-headline-md text-2xl text-warm-espresso mb-1">
+                Zuppa Soup
+              </h3>
+              <p class="text-on-surface-variant text-sm mb-2">
+                Hangat, creamy, dengan pastry renyah.
+              </p>
+              <span class="font-label-caps text-brass-accent"
+                >Mulai dari Rp 25.000</span
+              >
+            </div>
+          </div>
+          <!-- Lasagna -->
+          <div class="group">
+            <div
+              class="aspect-square overflow-hidden mb-6 rounded-lg border border-soft-border bg-white p-2"
+            >
+              <img
+                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                data-alt="A slice of hearty, multi-layered beef lasagna with bubbling melted cheese and rich tomato meat sauce. Plated on a high-end white ceramic dish with a sprig of fresh basil. Editorial style lighting emphasizing the savory layers."
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDrTN5SpZ03zcW3JvqPkrEuE060MTi62v6HAVGLVinqViqN3Cphwqg4YNcbgegerNq7blzFnVfmxY-Gz5JbC_w4bHpQwBLXWGE-Xmn8ruskLTifhxQOs69Pep6OtQjvpCDMe0WiS3HXDSq3pHnVqup5kzyUZaguAVeCxBQudzerlC3EFlKka9NrXyt9VRHVtFTg6_h1nDtB8GjRdX_Dd4gYmMa0w7LMv2MZEKnWM-Jewr3qZpBeFpQ5-Q"
+              />
+            </div>
+            <div class="text-center">
+              <h3 class="font-headline-md text-2xl text-warm-espresso mb-1">
+                Lasagna
+              </h3>
+              <p class="text-on-surface-variant text-sm mb-2">
+                Lapisan pasta dengan saus daging melimpah.
+              </p>
+              <span class="font-label-caps text-brass-accent"
+                >Mulai dari Rp 35.000</span
+              >
+            </div>
+          </div>
+          <!-- Klappertart -->
+          <div class="group">
+            <div
+              class="aspect-square overflow-hidden mb-6 rounded-lg border border-soft-border bg-white p-2"
+            >
+              <img
+                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                data-alt="Traditional Klappertart in a small foil tray, topped with cinnamon powder, raisins, and slivered almonds. The texture looks moist and creamy, photographed in soft-focus natural light on a warm wood background."
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCIA12Lji0J2hbYwv8eC5_amUiQ9c7Wg4gaT9wHagDwsrV6KAbhil70ixMBKE3m1bAM8fMJpfpgGmHk46l3vo2bO_WRV3TTvPXjA4r_jEZvB5fKILYsUH26-7968JNPQsGihO-Kc1mmnoPuRi6WG3ZJO_9poZteQlcebYFq74dN4isDMjEslr_MiPbuvVF_FfmfvRDRjMMsVVjoRf74e5_dlR5FeNXDvXD_3vdK19igVNDgzbDFWJuBA"
+              />
+            </div>
+            <div class="text-center">
+              <h3 class="font-headline-md text-2xl text-warm-espresso mb-1">
+                Klappertart
+              </h3>
+              <p class="text-on-surface-variant text-sm mb-2">
+                Tekstur lembut dengan kelapa muda pilihan.
+              </p>
+              <span class="font-label-caps text-brass-accent"
+                >Mulai dari Rp 20.000</span
+              >
+            </div>
+          </div>
+          <!-- Schotel -->
+          <div class="group">
+            <div
+              class="aspect-square overflow-hidden mb-6 rounded-lg border border-soft-border bg-white p-2"
+            >
+              <img
+                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                data-alt="Baked Macaroni Schotel in a porcelain baking dish, with a thick, golden cheese crust and visible bits of smoked beef. The shot is overhead, showing the rustic texture and savory appeal of the dish."
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfXigHleQ4SOJYd0P8Y8y4mxZ89uFI040qEdzcPEBmFSRePl4PT2TAdurhI1TpUPKzfW9AX8kmnaq4GXbQIYcynhygsd0qABCE6TW3pMxdfVNOgX3Aj4aurs1UqULb21iuYm76AY1c2zDtL5sDXHRwXEqQid9ikzvJpMDj4IHxMzK3dZR7jptbm7PtX5BzyuH0VgUKvfskDHqIiVLiOVCgppwKOs-VKHMyrs27aeKmSFTR61yEKRhnqA"
+              />
+            </div>
+            <div class="text-center">
+              <h3 class="font-headline-md text-2xl text-warm-espresso mb-1">
+                Schotel
+              </h3>
+              <p class="text-on-surface-variant text-sm mb-2">
+                Makaroni panggang klasik yang gurih dan padat.
+              </p>
+              <span class="font-label-caps text-brass-accent"
+                >Mulai dari Rp 25.000</span
+              >
+            </div>
+          </div>
+        </div>
+        <div class="mt-20 w-full foliage-divider"></div>
+      </div>
+    </section>
+    <!-- Galeri -->
+    <section
+      class="py-section-gap-desktop px-gutter bg-white overflow-hidden"
+      id="gallery"
+    >
+      <div class="max-w-container-max mx-auto">
+        <div class="text-center mb-16">
+          <span
+            class="font-label-caps text-label-caps text-brass-accent tracking-[0.3em]"
+            >VISUAL STORY</span
+          >
+          <h2 class="font-headline-lg text-headline-lg text-warm-espresso mt-2">
+            Momen Manis Anna Cake
+          </h2>
+        </div>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+          <div class="space-y-4">
+            <img
+              class="w-full h-64 object-cover rounded-lg border border-soft-border"
+              data-alt="A aesthetic close-up of a pastry chef piping frosting onto a cupcake. The lighting is soft and warm, highlighting the creamy texture of the frosting and the delicate touch of the artisanal process. Soft cream and beige tones dominate."
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDOE7P46rQhyPRjesDQM-TlsmMEDcicm7PlxnAVijZz3TUU3t9L6Up5AbnyaM4M4CPPVOKnJh-cK5bltit0uWxoLnPrQTLEehe6QYMT0w1zDhr0SQsqiFSe6OofE4fSgmZ4-bAe79PEzWJtYlVOXdj3zM0ZNZS2uxM-C3i5VonnUmE2US-aBtnNv8STo3EfSVq2Y_iVZ8A-X4pbuIlJbo44sUPVkbnWi8oTn6I1qU-ycfNJJwvcSzqfw"
+            />
+            <img
+              class="w-full h-96 object-cover rounded-lg border border-soft-border"
+              data-alt="An elegant display of various small pastries and cakes at a tea party setting. The table is decorated with fine china and brass accents, conveying a premium and exclusive atmosphere."
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGiJVZpOs_qrj8bTo0pE5YHYfKTNvb20csSP6tVhIcIp2wDqk425rp_rcWN7grOGc3WkRJlS-jIjEne_oXYEbj87TCCdRN2mWhPWvcPMCwvDKIYvVomG-z9Xb9K7w4FGHC02VEi_m1k0BGzFkBjHXmRKs1I3HeqZjmTXUIAtmONMS8tfIrUjKiPbQiEIoUTymY2EP1wnIYq4aX6-AM5osbBUUB0k0-eLaquxKR7WEl8ItZhCsHsZmmIQ"
+            />
+          </div>
+          <div class="space-y-4 pt-12">
+            <img
+              class="w-full h-80 object-cover rounded-lg border border-soft-border"
+              data-alt="Close-up of a beautifully packaged gift box from Anna Cake, tied with a dusty rose silk ribbon and a small brass-colored sprig. The branding is subtle and high-end."
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuDfodjREooW-M9iv7i7Wt-gUwYgM9Sx3r3Tdgs16qoHndcUQee7_o8LxrxolXCkGlUZaiU-ZMIabWAvrZvD0QnA9fukXhb1knCddjVJwcgOaT7zzjsqETjWy-zJUAwOoqAE-s46Rpq2uqcpYw9KanRAsYqCSD7Ry7fZFgyGx95oO_ilNqRQUwgimVc_Lv8cwyCT0fugqL1auywLOMwL27LzoSB2LXQNCZCvvPzEET3djWNKH2xk5PAvGw"
+            />
+            <img
+              class="w-full h-64 object-cover rounded-lg border border-soft-border"
+              data-alt="A minimalist overhead shot of a single eclair on a marble plate next to a cup of espresso. The composition is clean, sophisticated, and highlights the artisanal quality."
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtyrJVvwaqzikwuLInRASNfqw0XeWTydYjdPgNaTzfYNhHQuz5iXbw-G3yugLwLqy6ROhrRly0jsf83EOnKNEreC2i_8SIhvdDz_bygE0W7AlRkiIlI2mBHKHvePR9_UvK4s_NPf1YWhFBvWkTxpZuyEVkuJ4CwOQQBHwW4vMob7h7gHb4nWXB21fVM-OxXbWr6sZBISIMURkEkP7v6f4JBRVMKp4tMUwSEuWj7VYDt5YTPT3JzjEUIg"
+            />
+          </div>
+          <div class="space-y-4">
+            <img
+              class="w-full h-96 object-cover rounded-lg border border-soft-border"
+              data-alt="A warm, bright kitchen scene with fresh ingredients like flour, eggs, and vanilla beans arranged neatly. The mood is authentic and emphasizes the use of premium natural ingredients."
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuCwOdcztQEMIZk716K1vp3jHWmykqUxmSatdyHEZPpnU3TogY7cn_rxp6m7bpCE_44Te2zIqRfnotqZYg74tX0t-uRwA3BU8u5CcbullG7M3sFYuo6EzBMIal8DxcTYzwEl0SWaFkYRG6Up8nBky5d4YDgIfuxsLRtGejWlHsLTkuGipXyFax2zxVdu8_2nbrJokjLiuyOoOmqC3YT_ylo8zfepMRWt8T6x_I0WD1JkfrxXfchjztP6Pw"
+            />
+            <img
+              class="w-full h-64 object-cover rounded-lg border border-soft-border"
+              data-alt="Macro photography of a layered cake slice, showing the moist sponge and rich cream filling textures. The lighting creates a high-contrast, editorial food photography look."
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPD9tUWi2BcJ2xzZ1o9yED-gVBWn8exBlf_kQOByu6lkF-LoUu9W9u9c8WQ2EyUOWOHo9FlBJd9WlADcgBr7uzJI7SuszoVn5m9QE3mz_R9NdBfZGOsoFCoXnPheftOsfEA_9pAxKCI6_ve-W5vuma8PaWGLGKFASWJ6wjF9KoU6Svu2c7U_OfLYk_5xOUzJcPf1BVvlDR97BCrsRb9krR9UCB3QwUyeiAIFm-9TyF4LePCZBJ056H5Q"
+            />
+          </div>
+          <div class="space-y-4 pt-8">
+            <img
+              class="w-full h-64 object-cover rounded-lg border border-soft-border"
+              data-alt="A happy customer receiving a beautifully wrapped cake, with a focus on the joyful interaction and the high-quality packaging. The lighting is soft and celebratory."
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDuf_7JYOm7W2PmF8BGqmHOy6uA0BGUoVoHYJRZhdqOxkXt5syC4td3bx38Bazmce8LXnQQP6LiLaWAVdd7Vw0S8eYV5Vu74llRFxt-fAe2kNEcNo3zwsD8tg8qTt8kAGLhsKnLolTtorzZlJO63UBq4YvxoTJAEXQMW_l4oMg79G3Q7fOr8B8GDn8SY1PFVwCAVljX8zSiKJ3ZTf5wUxvj8nNXZ-EU6qlGsVKSVeoRadQsH9EGkM4ng"
+            />
+            <img
+              class="w-full h-80 object-cover rounded-lg border border-soft-border"
+              data-alt="A collection of assorted donuts arranged in a minimalist grid pattern on a pale cream background. Each donut has a unique premium topping, showing variety and consistency."
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuA0Rmx2Sq3uWi0ptbhqp1ddzQnwU2eo04VjnuGgflmbiNwbqY6ZJZULf4pj0umMCuQ9qy__uVBscICRzUovniXkDIdGWM4JXPwn7rwYytk4sNgiV9-8RkFOcGfnGlSDORUbFCsSYqCQBBm5r1SLFc5Xogbku6H92jLJ1i0myWGG9GilCzNn102x-4ISE8UZ0X1tsZwSa8CKWIEOopyrdI4pP-KS38wE4XaL2NkS3GlXKBU4WBDFPJEAEw"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Testimoni -->
+    <section class="py-section-gap-desktop px-gutter bg-cream-bg" id="reviews">
+      <div class="max-w-container-max mx-auto">
+        <div class="text-center mb-16">
+          <span
+            class="font-label-caps text-label-caps text-brass-accent tracking-[0.3em]"
+            >FEEDBACK</span
+          >
+          <h2 class="font-headline-lg text-headline-lg text-warm-espresso mt-2">
+            Apa Kata Mereka?
+          </h2>
+        </div>
+        <div class="grid md:grid-cols-3 gap-8">
+          <div
+            class="bg-white p-10 border border-soft-border rounded-lg text-center shadow-sm"
+          >
+            <span
+              class="material-symbols-outlined text-dusty-rose mb-4 block scale-150"
+              >format_quote</span
+            >
+            <p class="italic text-on-surface-variant font-body-lg">
+              Testimoni pelanggan akan segera hadir
+            </p>
+          </div>
+          <div
+            class="bg-white p-10 border border-soft-border rounded-lg text-center shadow-sm"
+          >
+            <span
+              class="material-symbols-outlined text-dusty-rose mb-4 block scale-150"
+              >format_quote</span
+            >
+            <p class="italic text-on-surface-variant font-body-lg">
+              Testimoni pelanggan akan segera hadir
+            </p>
+          </div>
+          <div
+            class="bg-white p-10 border border-soft-border rounded-lg text-center shadow-sm"
+          >
+            <span
+              class="material-symbols-outlined text-dusty-rose mb-4 block scale-150"
+              >format_quote</span
+            >
+            <p class="italic text-on-surface-variant font-body-lg">
+              Testimoni pelanggan akan segera hadir
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Hubungi Kami -->
+    <section class="py-section-gap-desktop px-gutter bg-white relative">
+      <div
+        class="absolute inset-0 opacity-5 pointer-events-none"
+        style="
+          background-image: url(&quot;data:image/svg+xml;utf8,&lt;svg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'&gt;&lt;path d='M30 0 L32 2 L30 4 L28 2 Z' fill='%23D4AF37'/&gt;&lt;/svg&gt;&quot;);
+        "
+      ></div>
+      <div class="max-w-3xl mx-auto text-center space-y-10">
+        <h2 class="font-headline-lg text-headline-lg text-warm-espresso">
+          Ingin Pesan? Hubungi Kami
+        </h2>
+        <p class="font-body-lg text-on-surface-variant">
+          Kami melayani pesanan setiap hari dengan cinta. Pesan sekarang untuk
+          momen spesial Anda.
+        </p>
+        <div
+          class="flex flex-col md:flex-row gap-6 justify-center items-center"
+        >
+          <a
+            class="w-full md:w-auto flex items-center justify-center gap-3 bg-dusty-rose text-white px-10 py-4 rounded-full font-label-caps text-label-caps hover:bg-warm-espresso transition-all duration-300"
+            href="https://wa.me/628123456789"
+          >
+            <span class="material-symbols-outlined">chat</span>
+            WHATSAPP
+          </a>
+          <a
+            class="w-full md:w-auto flex items-center justify-center gap-3 border border-brass-accent text-warm-espresso px-10 py-4 rounded-full font-label-caps text-label-caps hover:bg-cream-bg transition-all duration-300"
+            href="https://instagram.com/annacakejember"
+          >
+            <span class="material-symbols-outlined">camera</span>
+            INSTAGRAM
+          </a>
+        </div>
+        <div class="pt-8 space-y-2">
+          <p class="font-label-caps text-brass-accent text-sm">
+            JAM OPERASIONAL
+          </p>
+          <p class="font-headline-md text-xl text-warm-espresso">
+            08.00 - 18.00 WIB
+          </p>
+        </div>
+      </div>
+    </section>
+    <!-- Footer -->
+    <footer
+      class="bg-cream-bg border-t border-soft-border py-section-gap-desktop px-gutter"
+    >
+      <div class="flex flex-col items-center gap-8 max-w-container-max mx-auto">
+        <div class="font-headline-md text-headline-md text-warm-espresso">
+          Anna Cake
+        </div>
+        <nav class="flex flex-wrap justify-center gap-x-12 gap-y-4">
+          <a
+            class="text-warm-espresso/70 hover:text-dusty-rose font-label-caps text-label-caps transition-colors underline decoration-brass-accent underline-offset-4"
+            href="#menu"
+            >Menu</a
+          >
+          <a
+            class="text-warm-espresso/70 hover:text-dusty-rose font-label-caps text-label-caps transition-colors underline decoration-brass-accent underline-offset-4"
+            href="#reviews"
+            >Testimonials</a
+          >
+          <a
+            class="text-warm-espresso/70 hover:text-dusty-rose font-label-caps text-label-caps transition-colors underline decoration-brass-accent underline-offset-4"
+            href="#contact"
+            >Contact Us</a
+          >
+        </nav>
+        <div class="w-32 foliage-divider opacity-30"></div>
+        <p
+          class="text-warm-espresso/50 font-label-caps text-label-caps text-center"
+        >
+          © 2026 Anna Cake Jember. Handcrafted with love.
+        </p>
+      </div>
+    </footer>
+    <script>
+      // Simple observer for fade-in animations
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("opacity-100", "translate-y-0");
+              entry.target.classList.remove("opacity-0", "translate-y-10");
+            }
+          });
+        },
+        { threshold: 0.1 },
+      );
+
+      document.querySelectorAll("section, .group").forEach((el) => {
+        el.classList.add(
+          "transition-all",
+          "duration-1000",
+          "opacity-0",
+          "translate-y-10",
+        );
+        observer.observe(el);
+      });
+    </script>
   </body>
 </html>
