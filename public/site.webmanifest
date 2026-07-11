@@ -1,0 +1,14 @@
+{
+  "name": "Anna Cake Jember",
+  "short_name": "Anna Cake",
+  "icons": [
+    {
+      "src": "/logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "theme_color": "#FDFBF7",
+  "background_color": "#FDFBF7",
+  "display": "standalone"
+}
